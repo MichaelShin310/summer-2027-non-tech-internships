@@ -2,7 +2,7 @@
 
 Most internship lists on GitHub are for software roles. This one is for HR, supply chain, journalism, policy, sustainability, marketing, accounting, finance and sales students.
 
-**188 open roles in the United States, checked December 26, 2026.**
+**205 open roles in the United States, checked December 28, 2026.**
 
 [Human resources](#human-resources) · [Supply chain and operations](#supply-chain-and-operations) · [Journalism, policy and nonprofit](#journalism-policy-and-nonprofit) · [Sustainability](#sustainability) · [Marketing and communications](#marketing-and-communications) · [Accounting, audit and tax](#accounting-audit-and-tax) · [Finance](#finance) · [Sales and business development](#sales-and-business-development)
 
@@ -37,6 +37,7 @@ Open a role to see its details and a link to the original posting. You don't nee
 
 | Company | Role | Location | Closes | Link |
 |---|---|---|---|---|
+| Western Digital | Global Supply Chain & Procurement Intern (Summer 2027) | San Jose, CA | Not stated | [View](https://utern.ai/j/smartrecruiters-westerndigital-744000165141479) |
 | Meijer | Indirect Procurement Intern (Summer 2027) | Grand Rapids, MI | Not stated | [View](https://utern.ai/j/workday-meijer-R000721992) |
 | Pacific Fusion | Summer 2027 Inventory, Facility, and Logistics Internship | Los Lunas, NM | Not stated | [View](https://utern.ai/j/greenhouse-pacificfusion-4517332009) |
 | Formlabs | Marketing Events Logistics Intern - Summer 2027 | Somerville, MA | Not stated | [View](https://utern.ai/j/greenhouse-formlabs-8400561) |
@@ -46,14 +47,18 @@ Open a role to see its details and a link to the original posting. You don't nee
 | Amazon | Supply Chain Manager Intern – Summer 2027 | Seattle, WA | Not stated | [View](https://utern.ai/j/amazon-8784bc9b-60aa-4377-9641-623d440d9a59) |
 | Lowe's | Pro Delivery & Logistics Intern – Undergrad Internship – Summer 2027 | Mooresville, NC | Not stated | [View](https://utern.ai/j/phenom-lowes-LOWEUSJR02672822EXTERNALENUS) |
 | Rocket Lab Corporation | Indirect Procurement Intern Summer 2027 | Long Beach, CA | Not stated | [View](https://utern.ai/j/greenhouse-rocketlab-7989063003) |
+| Avery Dennison | Procurement Intern - Summer 2027 | Mentor, OH, United States | Not stated | [View](https://utern.ai/j/smartrecruiters-averydennison-744000148867065) |
 | Zoox | Supply Chain AI Intern (Summer 2027) | Foster City, CA | Not stated | [View](https://utern.ai/j/lever-zoox-1a41e141-7e0b-4474-b4eb-bf89032bd7a8) |
 | Watts Water | Supply Chain & Logistics Intern, Summer 2027 | Fort Myers, FL | Not stated | [View](https://utern.ai/j/workday-wattswater-10017619) |
+| Wabtec | Summer 2027 Manufacturing Operations/Supply Chain Internship | Erie, PA | Not stated | [View](https://utern.ai/j/bob%3Aweb%3A090a8428863955fb1e7219f3) |
 | UPS | Real Estate Procurement Intern Summer 2027 | US | Not stated | [View](https://utern.ai/j/workday-hcmportal-R26030587) |
+| RF-SMART | Supply Chain Analyst Intern - Summer 2027 | Highlands Ranch, CO or Jacksonville, FL | Not stated | [View](https://utern.ai/j/greenhouse-rfsmart-5437729008) |
 | QTS Data Centers | Construction Procurement Intern (Summer 2027) | Irving, TX | Not stated | [View](https://utern.ai/j/workday-qtsdatacenters-R2026-2144) |
 | QTS Data Centers | Summer 2027 Internship: Procurement and Supply Chain | Multiple US locations | Not stated | [View](https://utern.ai/j/workday-qtsdatacenters-R2026-2088) |
 | PulteGroup | Procurement Intern Summer 2027 | Las Vegas, NV | Not stated | [View](https://utern.ai/j/workday-pultegroup-JR9891) |
 | POET | International Logistics Intern - Summer 2027 | Sioux Falls, SD | Not stated | [View](https://utern.ai/j/firstparty-poet-com-3enp9x1) |
 | POET | Logistics Intern - Summer 2027 | Wichita, KS | Not stated | [View](https://utern.ai/j/firstparty-poet-com-4g3o2xe) |
+| Plastipak | Manufacturing Operations & Logistics Intern - Summer 2027 | Garland, TX | Not stated | [View](https://utern.ai/j/workday-plastipak-REQ25022) |
 | Nissan | Inbound Logistics Intern - Summer 2027 | Smyrna, TN | Not stated | [View](https://utern.ai/j/workday-alliance-R00214295) |
 | Momentive | Summer 2027 Intern - Logistics Optimization | Niskayuna, NY | Not stated | [View](https://utern.ai/j/workday-momentive-R9741) |
 | Love's | Logistics Intern (Summer 2027) | Oklahoma City, OK | Not stated | [View](https://utern.ai/j/firstparty-loves-com-9yyktro) |
@@ -62,9 +67,8 @@ Open a role to see its details and a link to the original posting. You don't nee
 | Humana | Supply Chain & Business Intelligence Intern - Summer 2027 | Remote, OH | Not stated | [View](https://utern.ai/j/workday-humana-R-437906) |
 | Highmark Health | Summer 2027 Enterprise Procurement Undergraduate Supply Chain Intern | Pittsburgh, PA | Not stated | [View](https://utern.ai/j/workday-highmarkhealth-J286294) |
 | GlobalFoundries | Global Supply Chain, Procurement Intern (Summer 2027) | Austin, TX | Not stated | [View](https://utern.ai/j/workday-globalfoundries-JR-2604481) |
-| Elkay | Logistics Intern (Summer 2027) | Milwaukee, WI | Not stated | [View](https://utern.ai/j/workday-elkay-REQ-020102) |
 | Clarios | Logistics Procurement Intern, Summer 2027 | Milwaukee, WI | Not stated | [View](https://utern.ai/j/workday-clarios-WD51538) |
-| Amgen | Undergrad Intern - Operations - Global Supply Chain (Summer 2027) | United States - Remote | Not stated | [View](https://utern.ai/j/githubmd-zapply-2026-ptu072s) |
+| Cargill | Supply Chain Intern - Summer 2027 | See posting | Not stated | [View](https://utern.ai/j/bob%3Aweb%3Ab96d735ec38ef19c673cb60a) |
 
 ## Journalism, policy and nonprofit
 
@@ -87,21 +91,23 @@ Open a role to see its details and a link to the original posting. You don't nee
 | FOX | Summer 2027 FOX News Media Internship Program - FOX Weather | New York, NY | Not stated | [View](https://utern.ai/j/workday-fox-R50033961) |
 | Elevance Health | Public Policy Intern - Summer 2027 | Washington, DC | Not stated | [View](https://utern.ai/j/workday-elevancehealth-JR202078) |
 | CrowdStrike | Public Policy Intern - Summer 2027 | Multiple US locations | Not stated | [View](https://utern.ai/j/workday-crowdstrike-R31169) |
-| Amgen | Grad Intern – Global Regulatory Policy (Summer 2027) | Remote | Not stated | [View](https://utern.ai/j/githubmd-zapply-2026-9fka5o1) |
+| Amgen | Grad Intern – Global Regulatory Policy (Summer 2027) | Remote | Not stated | [View](https://utern.ai/j/workday-amgen-R-263543) |
 
 ## Sustainability
 
 | Company | Role | Location | Closes | Link |
 |---|---|---|---|---|
 | JLL | Sustainability Intern - Summer 2027 | Richmond, VA | Not stated | [View](https://utern.ai/j/githubmd-zapply-2026-cokkliv) |
-| Olsson | Environmental Sciences Intern (Summer 2027) | Denver, CO | Not stated | [View](https://utern.ai/j/greenhouse-olsson-5499141008) |
 | Langan Engineering & Environmental Services | Intern/Co-op - Environmental (Summer 2027) | Philadelphia, PA | Not stated | [View](https://utern.ai/j/greenhouse-langanengineeringandenvironmentalservicesllc-4371114009) |
 | Langan Engineering & Environmental Services | Environmental Intern/Co-op (Summer 2027) | Nashville, TN | Not stated | [View](https://utern.ai/j/greenhouse-langanengineeringandenvironmentalservicesllc-4463370009) |
 | GE Aerospace | Environmental/Health/Safety Intern – Summer 2027 | Hooksett, NH | Not stated | [View](https://utern.ai/j/phenom-geaerospace-GAOGAYGLOBALR5041385EXTERNALENGLOBAL) |
 | Langan Engineering & Environmental Services | Intern/Co-op - Environmental Permitting & Compliance (Summer 2027) | Houston, TX | Not stated | [View](https://utern.ai/j/greenhouse-langanengineeringandenvironmentalservicesllc-4393453009) |
 | Langan Engineering & Environmental Services | Environmental Intern / Trainee - Summer 2027 | San Francisco, CA | Not stated | [View](https://utern.ai/j/greenhouse-langanengineeringandenvironmentalservicesllc-4386144009) |
+| General Matter | Summer 2027 Internship - Environmental, Health & Safety (EHS) | Los Angeles, CA | Not stated | [View](https://utern.ai/j/greenhouse-generalmatter-5376633008) |
 | Varda Space Industries | Environmental Health & Safety (EHS) Internship – Summer 2027 | El Segundo, California | Not stated | [View](https://utern.ai/j/greenhouse-vardaspace-7527870003) |
+| Wabtec | Summer 2027 Environmental Health & Safety Internship | Erie, PA, United States | Not stated | [View](https://utern.ai/j/bob%3Aweb%3A6f9dd2185ee332fbc6814cda) |
 | Verdantas | Summer 2027 Environmental Intern | Wilmington, DE | Not stated | [View](https://utern.ai/j/workday-verdantas-R-101162) |
+| Stantec | Sustainability Intern - Buildings (Summer 2027) | Denver, CO, United States | Not stated | [View](https://utern.ai/j/githubmd-zapply-2026-9fe2zyd) |
 | JLL | Sustainability Summer 2027 Internship | Multiple US locations | Not stated | [View](https://utern.ai/j/workday-jll-REQ556402) |
 | Burlington | Sustainability Intern - Summer 2027 | Burlington | Not stated | [View](https://utern.ai/j/workday-burlington-R104521) |
 
@@ -127,18 +133,19 @@ Open a role to see its details and a link to the original posting. You don't nee
 | Universal Music Group | Summer 2027 Internship: Creative (A&R, Brand & Label) | CA, FL, NY, TN | Not stated | [View](https://utern.ai/j/workday-umusic-UMG-28540) |
 | Quicken Loans | Public Relations Intern - Summer 2027 | Detroit, MI | Not stated | [View](https://utern.ai/j/workday-quickenloans-R-084660) |
 | PulteGroup | Social Media & Marketing Intern, Summer 2027 | Denver, CO | Not stated | [View](https://utern.ai/j/workday-pultegroup-JR9899) |
+| Peraton | Summer 2027 Social Media & Marketing Analyst Intern | See posting | Not stated | [View](https://utern.ai/j/bob%3Aweb%3A8c88a4d7f273761b0903af10) |
 | NVIDIA | Global Communications Intern - Summer 2027 | Santa Clara, CA | Not stated | [View](https://utern.ai/j/workday-nvidia-JR2030497) |
 | NVIDIA | Marketing Communications Intern, AI - Summer 2027 | Santa Clara, CA | Not stated | [View](https://utern.ai/j/githubmd-zapply-2026-gkalf0m) |
 | Moog | Summer 2027 Marketing Intern | East Aurora, NY | Not stated | [View](https://utern.ai/j/workday-moog.wd5.myworkdayjobs.com-moog_external_career_site-job-buffalo-ny-intern--marketing_r-26-22133) |
-| KeyBank | Summer 2027 Marketing Analytics Internship | Brooklyn, OH | Not stated | [View](https://utern.ai/j/workday-keybank-R-42822) |
 | JLL | Communications Summer 2027 Internship | New York, NY | Not stated | [View](https://utern.ai/j/workday-jll-REQ555042) |
 | Insulet | Intern, Corporate Communications (Summer 2027) | Acton, MA | Not stated | [View](https://utern.ai/j/workday-insulet-REQ-2026-19271) |
-| IJM | Communications Intern - Summer 2027 | 2 Locations | Not stated | [View](https://utern.ai/j/workday-ijm-R-02742) |
 | Huntington Bank | Summer 2027 Social Media Internship | 4 Locations | Not stated | [View](https://utern.ai/j/workday-huntington-R0075582) |
+| HNTB | Communications & Graphics Intern - Summer 2027 | Raleigh, NC | Not stated | [View](https://utern.ai/j/workday-hntb-R-31513) |
 | HNTB | Communications Intern - Summer 2027 | Nashville, TN | Not stated | [View](https://utern.ai/j/workday-hntb-R-31413) |
 | FOX | Summer 2027 FOX News Media Internship Program - Data Analytics | New York, NY | Not stated | [View](https://utern.ai/j/workday-fox-R50033981) |
 | FOX | Summer 2027 FOX News Media Internship - Graphic Design | New York, NY | Not stated | [View](https://utern.ai/j/workday-fox-R50033985) |
 | FOX | Summer 2027 FOX News Media Internship Program - Technical Operations | New York, NY | Not stated | [View](https://utern.ai/j/workday-fox-R50033946) |
+| Estee Lauder | Marketing Internships Summer 2027 | See posting | Not stated | [View](https://utern.ai/j/bob%3Aweb%3A1bfb496d7fbcb3adbe407fa8) |
 | Conagra Brands | Brand Management Internship, Summer 2027 | Chicago, Illinois | Not stated | [View](https://utern.ai/j/workday-conagrabrands-Req-040145) |
 | Avis Budget Group | Accelerate - Marketing Intern, Paid Media - Summer 2027 | Parsippany, NJ | Not stated | [View](https://utern.ai/j/workday-avisbudget-R0191819) |
 | Adobe | Design Program Manager Intern - Internal Communications (Summer 2027) | Multiple US locations | Not stated | [View](https://utern.ai/j/workday-adobe-R173608) |
@@ -155,22 +162,24 @@ Open a role to see its details and a link to the original posting. You don't nee
 | OpenSesame | Accounting & Finance Internship - Summer 2027 | Remote | Not stated | [View](https://utern.ai/j/greenhouse-opensesame-8418223) |
 | Harrison Street | Accounting Intern, Summer 2027 | Chicago, IL | Not stated | [View](https://utern.ai/j/lever-harrisonst-270f8c23-2116-4be7-87d2-1c5d16be42e7) |
 | Fanatics Collectibles | Accounting & Finance Automation Intern - Summer 2027 | Los Angeles, CA | Not stated | [View](https://utern.ai/j/greenhouse-fanaticscollectibles-4515586009) |
+| Burns Engineering, Inc. | Accounting & Finance Intern - Summer 2027 | Philadelphia, PA | Not stated | [View](https://utern.ai/j/greenhouse-burnsengineeringinc-4510491009) |
 | Fanatics Collectibles | Summer 2027 Accounting & Controllership Intern | New York, NY | Not stated | [View](https://utern.ai/j/greenhouse-fanaticscollectibles-4507797009) |
 | AtriCure | Accounting Co-op Summer 2027 | Mason, OH | Not stated | [View](https://utern.ai/j/greenhouse-co-op_intern-4455466009) |
+| Charles River Associates | Accounting/Business/Finance Consulting Analyst/Associate Intern (Summer 2027) | Boston, MA | Not stated | [View](https://utern.ai/j/greenhouse-charlesriverassociates-8160288) |
 | Watts Water | Internal Audit Intern, Summer 2027 | North Andover, MA | Not stated | [View](https://utern.ai/j/workday-wattswater-10017949) |
+| Walmart | Summer 2027 Corporate Intern: Global Audit | See posting | Not stated | [View](https://utern.ai/j/bob%3Aweb%3A243a5713ef6dca93849e55bb) |
 | TransUnion | Global Audit and Advisory Intern - Summer 2027 | Chicago, IL | Not stated | [View](https://utern.ai/j/workday-transunion-19043639) |
 | Susquehanna (SIG) | Tax Internship - Summer 2027 | Bala Cynwyd, PA | Not stated | [View](https://utern.ai/j/jibe-careers.sig.com-en-us-10965) |
-| SC Johnson | Finance/Accounting Intern - Summer 2027 | Racine, WI | Not stated | [View](https://utern.ai/j/workday-scj-32660) |
 | Ryan | Summer 2027 Intern, Real Property Tax | Austin, TX | Not stated | [View](https://utern.ai/j/workday-ryan-R0020739) |
 | Ryan | Summer 2027 Intern, Employment Tax | Austin, TX | Not stated | [View](https://utern.ai/j/workday-ryan-R0020722) |
 | Ryan | Real Property Tax Intern (Summer 2027) | Scottsdale, AZ | Not stated | [View](https://utern.ai/j/workday-ryan-R0020765) |
 | Ryan | Severance Tax Consulting Intern (Summer 2027) | Houston, TX | Not stated | [View](https://utern.ai/j/workday-ryan-R0015214) |
 | PwC | Tax JD Intern - Summer 2027 | Los Angeles, CA | Not stated | [View](https://utern.ai/j/workday-pwc.wd3.myworkdayjobs.com-us_entry_level_careers-job-ca-los-angeles-los-angeles---tax-jd---intern---summer-2027_6122610eib-1) |
 | PTC | IT Internal Audit Intern (Summer 2027) | Boston, MA | Not stated | [View](https://utern.ai/j/workday-ptc-JR113082) |
-| Nissan | R&D Tax Credit Intern - Summer 2027 | Franklin, TN | Not stated | [View](https://utern.ai/j/workday-alliance-R00214236) |
 | Katz, Sapper & Miller | Audit Intern (Summer 2027) | Fort Wayne | Not stated | [View](https://utern.ai/j/workday-ksmcpa-R-100499) |
 | Inspire Brands | Internal Audit Intern - Summer 2027 | Atlanta, GA | Not stated | [View](https://utern.ai/j/workday-inspirebrands-JR41975) |
 | Huron | Internal Audit and Risk Management Internship - Data Analytics & AI, Summer 2027 | Washington, DC | Not stated | [View](https://utern.ai/j/workday-huron-JR-0017165) |
+| HEC | Tax Intern (Summer 2027) | Houston, TX | Not stated | [View](https://utern.ai/j/workday-hec-R006520) |
 | GlobalFoundries | Corporate Accounting Analyst Intern - Summer 2027 | Richardson, TX | Not stated | [View](https://utern.ai/j/githubmd-zapply-2026-97bhsfm) |
 | Deloitte | Tax Intern - JD - Summer 2027 | Multiple US locations | Not stated | [View](https://utern.ai/j/deloitte-364866) |
 | Cherry Bekaert | Summer 2027 Audit Intern | Atlanta, GA | Not stated | [View](https://utern.ai/j/workday-cbh-SUMME006442) |
@@ -184,12 +193,15 @@ Open a role to see its details and a link to the original posting. You don't nee
 
 | Company | Role | Location | Closes | Link |
 |---|---|---|---|---|
+| BAE Systems | Finance Intern (Summer 2027) | Fort Wayne, IN | Not stated | [View](https://utern.ai/j/githubmd-zapply-2026-65a19eg) |
 | Mars | Summer 2027 Mars Petcare Finance Internship | Franklin, Tennessee, United States | Not stated | [View](https://utern.ai/j/phenom-mars-MARSGLOBALR165566EXTERNALENGLOBAL) |
 | Salesforce | Finance Intern - Finance Operations Associate | Indianapolis, IN, Atlanta, GA | Not stated | [View](https://utern.ai/j/simplify-4c6b3b34-74f3-4c1a-96db-30b39473699a) |
 | B. F. Saul | Investment Intern (Summer 2027) | Bethesda, MD | Not stated | [View](https://utern.ai/j/lever-bfsaul-4b833ebc-24a2-4366-b8af-7fda425414ac) |
+| iCapital | Pre-Investments Technology Intern - Summer 2027 | New York, NY | Not stated | [View](https://utern.ai/j/greenhouse-icapitalnetwork-8958692002) |
 | Robinhood | Investor Relations Intern (Summer 2027) | New York, NY | Not stated | [View](https://utern.ai/j/greenhouse-robinhood-8421891) |
 | iCapital | Client Management, Wealth Managers - Summer 2027 Intern | New York, United States | Not stated | [View](https://utern.ai/j/greenhouse-icapitalnetwork-8956525002) |
 | iCapital | Investment Due Diligence Intern, Summer 2027 | New York, NY | Not stated | [View](https://utern.ai/j/greenhouse-icapitalnetwork-8959236002) |
+| Wilshire Advisors LLC | Investment Solutions Intern (Summer 2027) | Santa Monica, United States | Not stated | [View](https://utern.ai/j/smartrecruiters-wilshireadvisorsllc-744000162833240) |
 | iCapital | Corporate Finance - Summer 2027 Intern | New York, United States | Not stated | [View](https://utern.ai/j/greenhouse-icapitalnetwork-8937982002) |
 | iCapital | Investor Relations - Summer 2027 Intern | New York, United States | Not stated | [View](https://utern.ai/j/greenhouse-icapitalnetwork-8938467002) |
 | Robinhood | Corporate Finance Intern (Summer 2027) | New York, NY | Not stated | [View](https://utern.ai/j/greenhouse-robinhood-8357464) |
@@ -198,18 +210,22 @@ Open a role to see its details and a link to the original posting. You don't nee
 | The Brattle Group | Research Analyst Intern (Economics & Finance) - Summer 2027 | New York, United States | Not stated | [View](https://utern.ai/j/greenhouse-thebrattlegroup-4735791005) |
 | Wintrust | Commercial Banking Internship (Summer 2027) | Denver, CO | Not stated | [View](https://utern.ai/j/workday-wintrust-261940) |
 | Wintrust | Wealth Management Intern - Summer 2027 | Chicago, IL | Not stated | [View](https://utern.ai/j/workday-wintrust-261937) |
+| Wabtec | Summer 2027 Finance Internship | Chicago, IL | Not stated | [View](https://utern.ai/j/bob%3Aweb%3A9f62b5016648c3d5361a0ba3) |
 | SouthState Bank | Summer 2027 Core Banking Intern | Remote | Not stated | [View](https://utern.ai/j/workday-southstatebank-R-06297) |
 | SouthState Bank | Summer 2027 Digital Banking Intern | Remote | Not stated | [View](https://utern.ai/j/workday-southstatebank-R-06300) |
 | Robinhood | Investment Analyst Intern (Summer 2027) | Menlo Park, CA | Not stated | [View](https://utern.ai/j/greenhouse-robinhood-8198187) |
 | RBC | Summer 2027, Personal Banking Client Advisor Intern | Multiple locations | Not stated | [View](https://utern.ai/j/workday-rbc-R-0000196005) |
 | Palantir | Finance Operator Intern | New York, NY | Not stated | [View](https://utern.ai/j/lever-palantir-bd7766c4-6aea-4b37-8d47-a8864bb9bd69) |
-| HNTB | Project Operations and Finance Intern - Summer 2027 | Boston, MA | Not stated | [View](https://utern.ai/j/githubmd-zapply-2026-47c2fh3) |
+| Kiewit | Finance Analyst Intern (Summer 2027) | See posting | Not stated | [View](https://utern.ai/j/bob%3Aweb%3A5b93c736e08d30d498f62ec6) |
+| Kiewit | Finance Intern Summer 2027 | See posting | Not stated | [View](https://utern.ai/j/bob%3Aweb%3A2099bc4423943c43898e8e9d) |
 | Empower | Summer 2027 Wealth Solutions Intern | Boston, MA | Not stated | [View](https://utern.ai/j/workday-empower-R.0064252) |
+| Deutsche Bank | Finance Internship Summer 2027 | See posting | Not stated | [View](https://utern.ai/j/bob%3Aweb%3Aa575a439f444453d1f45fee0) |
 | Conning | Investment Data Analyst Intern (Summer 2027) | Hartford, CT | Not stated | [View](https://utern.ai/j/workday-conning-JR1136) |
 | Cerity Partners | Summer 2027 Wealth Management Intern | Grand Rapids, MI | Not stated | [View](https://utern.ai/j/workday-ceritypartners-R956) |
 | Cerity Partners | Wealth Management Intern (Summer 2027) | Raleigh, NC | Not stated | [View](https://utern.ai/j/workday-ceritypartners-R1097) |
 | Baird | Private Wealth Management Intern (Summer 2027) | Anchorage, AK | Not stated | [View](https://utern.ai/j/workday-baird-R20261258) |
 | Baird | Private Wealth Management Intern - Summer 2027 | Janesville, WI | Not stated | [View](https://utern.ai/j/workday-baird-R20261290) |
+| Apple Bank | Summer 2027 Intern - Retail Banking | New York, NY | Not stated | [View](https://utern.ai/j/workday-applebank-2026-1415) |
 | ACORE Capital | Summer 2027 Finance Intern | Los Angeles, CA / San Francisco, CA | Not stated | [View](https://utern.ai/j/firstparty-acorecapital-com-cnkv7dx) |
 
 ## Sales and business development
@@ -218,20 +234,21 @@ Open a role to see its details and a link to the original posting. You don't nee
 |---|---|---|---|---|
 | MongoDB | Sales Intern (Summer 2027) | Austin, TX; New York, NY | Not stated | [View](https://utern.ai/j/greenhouse-mongodb-8446166) |
 | Divergent Technologies | Summer 2027 Business Development Intern (Aerospace & Defense) | Washington, DC | Not stated | [View](https://utern.ai/j/greenhouse-divergent-5510181008) |
+| Galderma | Sales Capabilities Data Analyst Intern (Summer 2027) | Boston, MA | Not stated | [View](https://utern.ai/j/speedyapply-ai-us-3iugsad) |
 | OpenSesame | Sales Internship - Summer 2027 | Remote | Not stated | [View](https://utern.ai/j/greenhouse-opensesame-8418206) |
 | OpenSesame | Sales Operations Internship - Summer 2027 | Remote | Not stated | [View](https://utern.ai/j/greenhouse-opensesame-8417908) |
 | NBCUniversal | Sales Marketing Intern - Summer 2027 | Hartford, CT | Not stated | [View](https://utern.ai/j/smartrecruiters-nbcuniversal3-744000162315360) |
 | NBCUniversal | Sales Intern - Summer 2027 | Hartford, CT | Not stated | [View](https://utern.ai/j/smartrecruiters-nbcuniversal3-744000162312217) |
 | NBCUniversal | Sales & Digital Media Intern - Summer 2027 | San Francisco, CA | Not stated | [View](https://utern.ai/j/smartrecruiters-nbcuniversal3-744000159988539) |
-| RF-SMART | SaaS Sales Internship - Summer 2027 | Jacksonville, Florida | Not stated | [View](https://utern.ai/j/greenhouse-rfsmart-5409028008) |
 | General Matter | Summer 2027 Internship - Business Development | South Bay, Los Angeles | Not stated | [View](https://utern.ai/j/greenhouse-generalmatter-5377119008) |
 | Uline | Sales Analyst Internship - Summer 2027 | 5 Locations | Not stated | [View](https://utern.ai/j/workday-uline-R268774) |
 | Smucker | Field Sales Intern - Summer 2027 | Remote, USA | Not stated | [View](https://utern.ai/j/workday-smucker-116138) |
+| RF-SMART | SaaS Sales Internship - Summer 2027 | Jacksonville, Florida | Not stated | [View](https://utern.ai/j/greenhouse-rfsmart-5409028008) |
 | Netsmart | Business Development Representative Intern (Summer 2027 Internship) | Overland Park, KS | Not stated | [View](https://utern.ai/j/workday-ntst-R015663) |
 | Mizuho | Summer 2027 Fixed Income Sales and Trading Internship – Derivatives Risk Solutions Americas | New York, NY | Not stated | [View](https://utern.ai/j/workday-mizuho-R7585) |
+| Meritage Homes | Sales Intern | Scottsdale, Arizona | Not stated | [View](https://utern.ai/j/bob%3Aweb%3A389401c66f85d225e6058ff3) |
 | Mars | Summer 2027 Mars Snacking Sales Internship | Chicago, IL | Not stated | [View](https://utern.ai/j/workday-mars-R165517) |
 | Highmark Health | Summer 2027 Strategic Business Development Undergraduate Internship | Multiple US locations | Not stated | [View](https://utern.ai/j/workday-highmarkhealth-J292319) |
-| Galderma | Summer 2027 Sales Capabilities Data Analyst Intern | Boston, MA | Not stated | [View](https://utern.ai/j/workday-galderma-JR022286) |
 | FOX | Summer 2027 FOX Corporation Internship Program - Ad Sales | New York, NY | Not stated | [View](https://utern.ai/j/workday-fox-R50034000) |
 | D. E. Shaw | Strategy and Business Development Intern Summer 2027 | New York, NY | Not stated | [View](https://utern.ai/j/firstparty-deshaw-com-t2ntwr) |
 | ABB | Electrification Sales Internship - Summer 2027 | Houston, Texas, United States of America | Not stated | [View](https://utern.ai/j/workday-abb-JR00048198) |
